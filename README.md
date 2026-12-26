@@ -58,6 +58,11 @@ VPN 어댑터의 인터페이스 메트릭이 Wi-Fi보다 낮으면 멀티캐스
 | `adb mdns services` (VPN 연결 상태) | 0건 (VPN이 멀티캐스트 라우트를 가져감) |
 | 스킬 스크립트 (직접 mDNS fallback) | `192.168.x.x:38241` 발견 → `connected` → `device` |
 
+## 크래시 수집 (선택)
+
+`app/libs/` 에 SDK 파일이 있고 `local.properties` 에 `crashUrl`, `crashKey` 가 있을 때만 켜진다. 셋 다 저장소에 없으므로,
+이 저장소를 그대로 빌드한 앱은 아무것도 보내지 않는다.
+
 ## 제약
 
 - Android 11(API 30) 이상에서만 동작한다(무선 디버깅 기능 자체가 11부터 있음).

@@ -17,6 +17,14 @@
         android:label="@string/app_name"
         android:theme="@android:style/Theme.DeviceDefault.DayNight">
 
+        <!-- 크래시 수집 (선택). 값과 SDK 가 없으면 아무 일도 하지 않는다 -->
+        <meta-data
+            android:name="com.jayvis.crashlytics.URL"
+            android:value="${crashUrl}" />
+        <meta-data
+            android:name="com.jayvis.crashlytics.KEY"
+            android:value="${crashKey}" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true">

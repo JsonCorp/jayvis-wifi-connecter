@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-26-2148-optional-crash-reporting",
+  "title": "크래시 수집을 선택 기능으로 추가 (공개 저장소에는 SDK, 주소, 키가 없음)",
+  "summary": "SDK 파일과 설정값이 개발 PC에 있을 때만 크래시와 멈춤을 수집 서버로 보낸다. 저장소를 그대로 받아 빌드하면 아무것도 보내지 않는다. 코드는 완료, 휴대폰 설치는 남음.",
+  "request": "jayvis 저장소의 Android 앱에 모두 크래시 수집을 적용해 배포",
+  "importance": "high",
+  "importance_reason": "휴대폰에 설치해 확인하지 못했다",
+  "category": "기능",
+  "areas": [
+    "app"
+  ],
+  "check_points": [
+    {
+      "text": "공개되는 내용에 문제가 없는지 본다",
+      "where": "README.md의 '크래시 수집 (선택)'"
+    }
+  ],
+  "verification": [
+    "SDK와 설정값이 있는 배포용 빌드에 SDK와 설정이 들어감",
+    "저장소 그대로 빌드하면 SDK가 없고 설정값이 비어 있음"
+  ],
+  "not_verified": [
+    "휴대폰 설치와 전송",
+    "부팅 뒤 무선 디버깅 자동 켜기가 그대로인지"
+  ]
+}
